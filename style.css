@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bg {
+    height: 500px;
+    background-image: url(web.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #ccc;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* Content layout */
+.content {
+    display: flex;
+}
+
+/* Biodata */
+.bio {
+    width: 30%;
+    background-color: #9cc;
+    padding: 20px;
+}
+
+.bio img {
+    width: 100%;
+    max-width: 150px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Pengalaman */
+.pengalaman {
+    width: 70%;
+    padding: 20px;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #9cc;
+}
+
+/* Footer */
+footer {
+    background-color: #ccc;
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+}
